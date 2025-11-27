@@ -1,5 +1,5 @@
 /*
-    This program should have the word    Ford  on the 4 digit display
+    This program should have the word    doug  on the 4 digit display
     One of the HEX values in character array  SEG_DONE is incorrect.
     Change the incorrect HEX value to one in the list of values in
     the question.
